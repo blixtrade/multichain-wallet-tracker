@@ -1,24 +1,53 @@
-# Multi-Chain Wallet Portfolio Tracker & MCP Server (9 Chains)
+<p align="center">
+  <img src="assets/hero.svg" alt="Multi-Chain Wallet Tracker — 9 Chains Parallel Portfolio Scanner" width="100%">
+</p>
 
-Zero-dependency, **zero-API-key** multi-chain wallet net-worth scanner + **native MCP server** across **9 blockchains**: **Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Smart Chain, Avalanche, Solana, and TON**. Paste any `0x…` address to scan all 7 EVM chains in parallel, or paste any Solana/TON wallet!
+<p align="center">
+  <a href="https://github.com/blixtrade/multichain-wallet-tracker/stargazers"><img src="https://img.shields.io/github/stars/blixtrade/multichain-wallet-tracker?style=for-the-badge&logo=github&color=38bdf8&labelColor=0b101b" alt="GitHub stars"></a>
+  <a href="https://github.com/blixtrade/multichain-wallet-tracker/actions/workflows/test.yml"><img src="https://img.shields.io/github/actions/workflow/status/blixtrade/multichain-wallet-tracker/test.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=CI&labelColor=0b101b" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Dependencies-0-14f195?style=for-the-badge&logo=npm&logoColor=white&labelColor=0b101b" alt="0 Dependencies">
+  <img src="https://img.shields.io/badge/MCP-Ready-8b5cf6?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=0b101b" alt="MCP Ready">
+  <img src="https://img.shields.io/badge/Chains-9-3b82f6?style=for-the-badge&logo=ethereum&logoColor=white&labelColor=0b101b" alt="9 Chains">
+  <img src="https://img.shields.io/badge/Node-%E2%89%A522-5FA04E?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0b101b" alt="Node 22+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge&labelColor=0b101b" alt="MIT"></a>
+</p>
 
-[![GitHub stars](https://img.shields.io/github/stars/blixtrade/multichain-wallet-tracker?style=flat&color=14f195)](https://github.com/blixtrade/multichain-wallet-tracker/stargazers) ![Node 22+](https://img.shields.io/badge/node-%E2%89%A522-5FA04E?logo=node.js&logoColor=white) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-2ea44f) ![MCP Ready](https://img.shields.io/badge/MCP-ready-7c3aed) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![CI](https://github.com/blixtrade/multichain-wallet-tracker/actions/workflows/test.yml/badge.svg)](https://github.com/blixtrade/multichain-wallet-tracker/actions/workflows/test.yml)
+<p align="center">
+  <b><a href="#-quick-start">⚡ Quick Start</a></b> ·
+  <b><a href="#-mcp-server">🤖 MCP Server</a></b> ·
+  <b><a href="#-programmatic-api">📦 API</a></b> ·
+  <b><a href="https://blixtrade.github.io">🌐 Live Web Scanner</a></b> ·
+  <b><a href="https://github.com/blixtrade">🛠️ All 45+ Tools</a></b>
+</p>
 
-## Quick start (CLI)
+<p align="center">
+  <img src="assets/demo.svg" alt="multichain-wallet-tracker live terminal demo" width="880">
+</p>
+---
+
+## 💼 Supported Chains (9)
+
+- **EVM (all 7 scanned in parallel from one `0x…` address):** Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Smart Chain & Avalanche (native gas coin + USDC/USDT balances, live USD pricing via DexScreener)
+- **Solana:** SOL balance + SPL token accounts priced live
+- **TON:** TON native balance + Jettons via TonAPI
+
+---
+
+## ⚡ Quick Start
 
 ```bash
-# Scan an EVM wallet across all 7 EVM chains (ETH, Base, Arb, OP, Polygon, BSC, Avax) at once
+# Scan an EVM wallet across all 7 EVM chains in parallel
 npx -y github:blixtrade/multichain-wallet-tracker 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045
 
-# Filter to a single chain, or scan Solana / TON wallets directly
+# Filter to one chain or scan Solana / TON wallets directly
 npx -y github:blixtrade/multichain-wallet-tracker 0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045 --chain base
 npx -y github:blixtrade/multichain-wallet-tracker <solana-wallet> --md
 npx -y github:blixtrade/multichain-wallet-tracker <ton-wallet> --json
 ```
 
-Add `--json`, `--csv`, or `--md` for scripts, bots, and spreadsheets.
+---
 
-## Use as an MCP Server (Claude Desktop / Cursor / Claude Code)
+## 🤖 MCP Server
 
 ```json
 {
@@ -31,9 +60,11 @@ Add `--json`, `--csv`, or `--md` for scripts, bots, and spreadsheets.
 }
 ```
 
-Tools (2): `wallet_portfolio`, `list_supported_chains`.
+Tools (2): `wallet_portfolio` · `list_supported_chains`.
 
-## Programmatic API
+---
+
+## 📦 Programmatic API
 
 ```js
 import { getPortfolio } from "multichain-wallet-tracker";
@@ -42,4 +73,6 @@ const p = await getPortfolio("0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045");
 console.log(p.totalUsd, p.holdings);
 ```
 
-Part of the free open-source **[Blix Trade](https://github.com/blixtrade)** multi-chain toolkit. MIT Licensed.
+## 🧪 Contributing & License
+
+Run offline tests with `npm test`. Part of **[Blix Trade](https://github.com/blixtrade)** · [SECURITY.md](SECURITY.md) · **MIT Licensed.**
