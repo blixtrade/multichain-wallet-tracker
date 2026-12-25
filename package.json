@@ -1,0 +1,17 @@
+{
+  "name": "multichain-wallet-tracker",
+  "version": "1.0.0",
+  "description": "Zero-dependency, zero-API-key multi-chain wallet portfolio tracker & MCP server across 9 chains: Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Smart Chain, Avalanche, Solana & TON.",
+  "type": "module",
+  "bin": { "multichain-wallet-tracker": "bin/wallet-scan.js", "wallet-scan": "bin/wallet-scan.js" },
+  "scripts": { "start": "node bin/wallet-scan.js", "mcp": "node bin/wallet-scan.js --mcp", "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "keywords": ["wallet-tracker", "portfolio", "multichain", "ethereum", "base", "arbitrum", "optimism", "polygon", "bsc", "solana", "ton", "mcp", "mcp-server", "cli"],
+  "homepage": "https://blixtrade.github.io/",
+  "repository": { "type": "git", "url": "git+https://github.com/blixtrade/multichain-wallet-tracker.git" },
+  "license": "MIT",
+  "files": ["bin", "lib", "index.js", "index.d.ts"],
+  "main": "./index.js",
+  "exports": { "types": "./index.d.ts", "import": "./index.js" },
+  "types": "./index.d.ts"
+}
