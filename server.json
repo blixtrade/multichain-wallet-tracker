@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.blixtrade/multichain-wallet-tracker",
+  "title": "Multi-Chain Wallet Portfolio Tracker MCP Server (9 Chains)",
+  "description": "Zero-API-key 9-chain wallet portfolio scanner + MCP server across Ethereum, Base, Arbitrum, Optimism, Polygon, BNB, Avalanche, Solana & TON.",
+  "version": "1.0.0",
+  "websiteUrl": "https://blixtrade.github.io/multichain-wallet-tracker/",
+  "repository": {
+    "url": "https://github.com/blixtrade/multichain-wallet-tracker",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "multichain-wallet-tracker",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

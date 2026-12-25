@@ -1,0 +1,32 @@
+# Multi-Chain Wallet Portfolio Tracker MCP Server (9 Chains)
+
+> Zero-API-key 9-chain wallet portfolio scanner + MCP server across Ethereum, Base, Arbitrum, Optimism, Polygon, BNB, Avalanche, Solana & TON.
+
+- Repository: https://github.com/blixtrade/multichain-wallet-tracker
+- Landing Page: https://blixtrade.github.io/multichain-wallet-tracker/
+- Ecosystem Hub (45+ tools): https://blixtrade.github.io
+- Organization: https://github.com/blixtrade
+- License: MIT (Zero runtime dependencies, zero API keys required)
+
+## Quick Run (CLI)
+
+```bash
+npx -y github:blixtrade/multichain-wallet-tracker --help
+```
+
+## Claude Desktop / Cursor / Windsurf MCP Config
+
+```json
+{
+  "mcpServers": {
+    "multichain-wallet-tracker": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:blixtrade/multichain-wallet-tracker",
+        "--mcp"
+      ]
+    }
+  }
+}
+```

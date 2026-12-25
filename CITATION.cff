@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Multi-Chain Wallet Portfolio Tracker MCP Server (9 Chains)"
+message: "If you use this software in research, trading bots, or AI agents, please cite it using this metadata."
+type: software
+authors:
+  - name: "Blix Trade"
+    website: "https://blixtrade.github.io"
+repository-code: "https://github.com/blixtrade/multichain-wallet-tracker"
+url: "https://blixtrade.github.io/multichain-wallet-tracker/"
+license: MIT
+version: "1.0.0"
+keywords:
+  - wallet-tracker
+  - portfolio
+  - multichain
+  - evm
+  - solana
+  - ton
+  - mcp
