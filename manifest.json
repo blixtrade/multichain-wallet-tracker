@@ -1,0 +1,40 @@
+{
+  "manifest_version": "0.3",
+  "name": "multichain-wallet-tracker",
+  "display_name": "Multi-Chain Wallet Tracker MCP",
+  "version": "1.0.0",
+  "description": "Zero-key 9-chain wallet net-worth scanner MCP (ETH, Base, Arb, OP, BSC, SOL, TON).",
+  "author": {
+    "name": "Blix Trade",
+    "url": "https://blixvip.com"
+  },
+  "homepage": "https://blixtrade.github.io/multichain-wallet-tracker/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blixtrade/multichain-wallet-tracker"
+  },
+  "support": "https://github.com/blixtrade/multichain-wallet-tracker/issues",
+  "license": "MIT",
+  "keywords": [
+    "crypto",
+    "mcp",
+    "defi",
+    "blixtrade"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "bin/wallet-scan.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/bin/wallet-scan.js",
+        "--mcp"
+      ]
+    }
+  },
+  "compatibility": {
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
