@@ -3,7 +3,7 @@
   "name": "io.github.blixtrade/multichain-wallet-tracker",
   "title": "Multi-Chain Wallet Portfolio Tracker MCP Server (9 Chains)",
   "description": "Zero-key 9-chain wallet net-worth scanner MCP (ETH, Base, Arb, OP, BSC, SOL, TON).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://blixtrade.github.io/multichain-wallet-tracker/",
   "repository": {
     "url": "https://github.com/blixtrade/multichain-wallet-tracker",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "multichain-wallet-tracker",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"

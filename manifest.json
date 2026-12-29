@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "multichain-wallet-tracker",
   "display_name": "Multi-Chain Wallet Tracker MCP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-key 9-chain wallet net-worth scanner MCP (ETH, Base, Arb, OP, BSC, SOL, TON).",
   "author": {
     "name": "Blix Trade",
